@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+* Raised the minimum supported Python version to 3.12.
+
 ## Version 1.1.0
 
 * Dropped support for EOL python versions (3.8 and below)
