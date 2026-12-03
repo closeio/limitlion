@@ -20,9 +20,9 @@ throttle_configure(redis)
 while True:
     allowed, tokens, sleep = throttle('test', 5, 2, 8)
     if allowed:
-        print ('Do work here')
+        print('Do work here')
     else:
-        print ('Sleeping {}'.format(sleep))
+        print('Sleeping {}'.format(sleep))
         time.sleep(sleep)
 ```
 
