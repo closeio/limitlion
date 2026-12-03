@@ -24,7 +24,7 @@ test = [
     "pytest",
     "coverage",
     "pytest-cov",
-    "ruff",
+    "ruff==0.17.6",
     "freezefrog>=0.4.1"
 ]
 
